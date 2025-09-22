@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog — sumit.ml</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #0b0b0f;
+      --panel: #0b0b0f;
+      --text: #eaeff2;
+      --muted: #9aa0a6;
+      --accent: #a78bfa;
+      --container-w: 900px;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+      --ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+   
+    :root.light{
+      --bg: #ffffff;
+      --text: #0b0b0f;
+      --muted: #6b7280;
+      --accent: #6b21a8;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family:var(--ui);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.7;
+      padding-bottom:4rem;
+    }
+
+ 
+    header{
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      padding:1.25rem;
+    }
+    .wrap{
+      max-width:var(--container-w);
+      margin:0 auto;
+      padding:0 1.25rem;
+    }
+    .breadcrumb{
+      color:var(--muted);
+      font-size:0.95rem;
+      display:flex;
+      gap:0.6rem;
+      align-items:center;
+    }
+    .breadcrumb .home-icon{
+      color:var(--accent);
+      font-size:1rem;
+      margin-right:0.2rem;
+    }
+    .breadcrumb a{ color:var(--muted); text-decoration:none; }
+    .breadcrumb a:hover{ color:var(--accent); }
+
+
+    .container{
+      max-width:var(--container-w);
+      margin:2.2rem auto;
+      padding:0 1.25rem;
+    }
+
+    h1.page-title{
+      font-family:var(--ui);
+      font-size:2.1rem;
+      margin:0 0 0.8rem 0;
+      color:var(--text);
+    }
+
+    p.sub{
+      font-family:var(--mono);
+      color:var(--muted);
+      margin:0 0 1.8rem 0;
+      font-size:1.05rem;
+      letter-spacing:0.02em;
+    }
+
+
+    .post-list{ margin-top:1rem; }
+    .post{
+      padding:1.15rem 0;
+      border-bottom:1px solid rgba(255,255,255,0.03);
+    }
+    .post + .post{ margin-top:0; }
+
+    .post-title{
+      font-family:var(--ui);
+      font-weight:600;
+      font-size:1.15rem;
+      color:var(--text);
+      margin:0 0 0.5rem 0;
+    }
+
+    .post-excerpt{
+      font-family:var(--mono);
+      color:var(--muted);
+      margin:0 0 0.6rem 0;
+      font-size:0.98rem;
+    }
+
+    .post-meta{
+      font-family:var(--mono);
+      color:var(--muted);
+      font-size:0.88rem;
+      margin-top:0.25rem;
+    }
+
+
+    .spacer{ height:1.4rem; }
+
+ 
+    footer.site-footer{
+      max-width:var(--container-w);
+      margin:2.2rem auto 3.5rem;
+      padding:0 1.25rem;
+      border-top:1px solid rgba(255,255,255,0.03);
+      text-align:center;
+      color:var(--muted);
+    }
+    .footer-links{ margin:1.2rem 0; }
+    .footer-links a{
+      color:var(--accent);
+      text-decoration:none;
+      margin:0 0.6rem;
+      font-family:var(--ui);
+      font-weight:600;
+      letter-spacing:0.08em;
+    }
+    .social-icons{
+      display:flex;
+      gap:1.1rem;
+      justify-content:center;
+      margin:0.8rem 0;
+      font-size:1.05rem;
+      color:var(--muted);
+    }
+    .social-icons a{ color:var(--muted); text-decoration:none; }
+    .social-icons a:hover{ color:var(--accent); }
+
+    @media (max-width:720px){
+      :root{ --container-w: 680px; }
+      .wrap, .container{ padding:0 0.9rem; }
+      h1.page-title{ font-size:1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <span class="home-icon">👾</span>
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Blog</span>
+        <div style="margin-left:auto; opacity:0.9"> <!-- optional moon icon as in screenshot -->
+          <span style="color:var(--muted)">◐</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <h1 class="page-title">Blog</h1>
+    <p class="sub">Thoughts on programming, machine learning, and technology</p>
+
+    <div class="post-list">
+      <article class="post">
+        <h2 class="post-title"><a href="post-autograd.html" style="color:inherit; text-decoration:none">Autograd Logic</a></h2>
+        <p class="post-excerpt">the logic behind how autograd links to optimization through loss minimization</p>
+        <div class="post-meta">February 24, 2025 • 15 min read</div>
+      </article>
+
+      <article class="post">
+        <h2 class="post-title"><a href="resolution.html" style="color:inherit; text-decoration:none">My 2025 Resolution: Beyond the Roadmaps, Beyond the Timelines</a></h2>
+        <p class="post-excerpt">A week of self-reflection on my 2025 plan, and how I plan to elevate my knowledge fabric.</p>
+        <div class="post-meta">January 14, 2025 • 5 min read</div>
+      </article>
+
+      <article class="post">
+        <h2 class="post-title"><a href="post-ml-start.html" style="color:inherit; text-decoration:none">Getting Started with Machine Learning</a></h2>
+        <p class="post-excerpt">A comprehensive guide on getting started with machine learning, from math to practical implementation.</p>
+        <div class="post-meta">December 25, 2024 • 10 min read</div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-links">
+      <a href="index.html">Home Page</a>
+    </div>
+
+    <div class="social-icons" aria-hidden="false">
+    <a href="https://mail.google.com/mail/u/0/#inbox">Mail</a>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter</a>
+    </div>
+
+    <div style="color:var(--muted); font-family:var(--mono)">© 2025 sumit.ml</div>
+  </footer>
+</body>
+</html>

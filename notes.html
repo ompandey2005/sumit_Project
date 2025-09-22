@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Notes — sumit.ml</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #0b0b0f;
+      --text: #eaeff2;
+      --muted: #9aa0a6;
+      --accent: #a78bfa;
+      --container-w: 900px;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+      --ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family:var(--ui);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.7;
+      padding-bottom:3.5rem;
+    }
+    a{ color:var(--accent); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+
+    header{
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      padding:1.25rem;
+    }
+    .wrap{
+      max-width:var(--container-w);
+      margin:0 auto;
+      padding:0 1.25rem;
+    }
+    .breadcrumb{
+      color:var(--muted);
+      font-size:0.95rem;
+      display:flex;
+      gap:0.6rem;
+      align-items:center;
+    }
+    .breadcrumb a{ color:var(--muted); text-decoration:none; }
+    .breadcrumb .home-icon{ color:var(--accent); margin-right:0.2rem; }
+
+
+    .container{
+      max-width:var(--container-w);
+      margin:2.25rem auto;
+      padding:0 1.25rem;
+    }
+
+    h1.page-title{
+      font-family:var(--ui);
+      font-size:2.05rem;
+      margin:0 0 0.6rem 0;
+      color:var(--text);
+    }
+
+    .intro-desc{
+      font-family:var(--mono);
+      color:var(--muted);
+      font-size:1.02rem;
+      margin:0 0 1.8rem 0;
+      letter-spacing:0.02em;
+    }
+
+
+    .notes-list{ margin-top:0.6rem; }
+    .note {
+      padding:1.25rem 0;
+      border-bottom:1px solid rgba(255,255,255,0.03);
+    }
+
+    .note-title{
+      font-family:var(--ui);
+      font-weight:600;
+      font-size:1.05rem;
+      color:var(--text);
+      margin:0 0 0.5rem 0;
+    }
+
+    .note-desc{
+      font-family:var(--mono);
+      color:var(--muted);
+      margin:0 0 0.6rem 0;
+      font-size:0.98rem;
+    }
+
+    .note-meta{
+      font-family:var(--mono);
+      color:var(--muted);
+      font-size:0.88rem;
+      margin-top:0.18rem;
+    }
+
+    footer.site-footer{
+      max-width:var(--container-w);
+      margin:2.2rem auto 3.2rem;
+      padding:0 1.25rem;
+      border-top:1px solid rgba(255,255,255,0.03);
+      text-align:center;
+      color:var(--muted);
+    }
+    .footer-links{ margin:1.2rem 0; }
+    .footer-links a{
+      color:var(--accent);
+      text-decoration:none;
+      margin:0 0.6rem;
+      font-family:var(--ui);
+      font-weight:600;
+      letter-spacing:0.08em;
+    }
+    .social-icons{
+      display:flex;
+      gap:1.1rem;
+      justify-content:center;
+      margin:0.8rem 0;
+      font-size:1.05rem;
+      color:var(--muted);
+    }
+    .social-icons a{ color:var(--muted); text-decoration:none; }
+    .social-icons a:hover{ color:var(--accent); }
+
+  
+    @media (max-width:720px){
+      :root{ --container-w: 680px; }
+      .wrap, .container{ padding:0 0.9rem; }
+      h1.page-title{ font-size:1.6rem; }
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <span class="home-icon">👾</span>
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Notes</span>
+        <div style="margin-left:auto; opacity:0.9">
+          <span style="color:var(--muted)">◐</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="container" role="main">
+    <h1 class="page-title">Notes</h1>
+    <p class="intro-desc">A collection of notes that I have collected from my learning journey. Mostly Math and ML-related.</p>
+
+    <div class="notes-list">
+
+
+      <article class="note">
+        <h2 class="note-title"><a href="notes-math.html" style="color:inherit; text-decoration:none">Math References</a></h2>
+        <p class="note-desc">Formulas from my math learning journey for quick reference.</p>
+        <div class="note-meta">Last Updated: January 14, 2025</div>
+      </article>
+
+      
+      <article class="note">
+        <h2 class="note-title"><a href="notes-pytorch.html" style="color:inherit; text-decoration:none">PyTorch References</a></h2>
+        <p class="note-desc">PyTorch code snippets that I've used & learned from for quick reference.</p>
+        <div class="note-meta">Last Updated: January 20, 2025</div>
+      </article>
+
+   
+      <article class="note">
+        <h2 class="note-title"><a href="notes-books.html" style="color:inherit; text-decoration:none">Books</a></h2>
+        <p class="note-desc">Notes and summaries from the books I'm reading to learn ML and Math.</p>
+        <div class="note-meta">Last Updated: January 14, 2025</div>
+      </article>
+
+    </div>
+  </main>
+
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-links">
+      <a href="index.html">Home Page</a>
+    </div>
+
+    <div class="social-icons" aria-hidden="false">
+    <a href="https://mail.google.com/mail/u/0/#inbox">Mail</a>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter</a>
+    </div>
+
+    <div style="color:var(--muted); font-family:var(--mono)">© 2025 sumit.ml</div>
+  </footer>
+</body>
+</html>

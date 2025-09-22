@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning — sumit.ml</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0f11;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --accent: #a78bfa;
+      --mono: "JetBrains Mono", monospace;
+      --ui: "Inter", sans-serif;
+      --max-width: 720px;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--ui);
+      line-height: 1.6;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    
+    header {
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #2c2c2c;
+    }
+    .breadcrumb {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .breadcrumb a {
+      color: var(--muted);
+    }
+
+
+    .container {
+      max-width: var(--max-width);
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .desc {
+      font-family: var(--mono);
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.8rem;
+    }
+
+ 
+    .links {
+      font-family: var(--mono);
+      font-size: 1rem;
+    }
+    .links a {
+      display: block;
+      margin: 0.8rem 0;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+
+    footer {
+      border-top: 1px solid #2c2c2c;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer .home {
+      margin-bottom: 1rem;
+    }
+    footer .home a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    footer .icons {
+      margin: 0.5rem 0 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="breadcrumb">
+      <a href="index.html">Home</a> / Learning
+    </nav>
+  </header>
+
+
+  <main class="container">
+    <h1>Learning</h1>
+    <p class="desc">A collection of my learning: weekly reflections, materials I use, and more.</p>
+    <div class="links">
+      <a href="#">Weekly Reflections</a>
+      <a href="#">Learning Utensils</a>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="home">
+      <a href="index.html">Home Page</a>
+    </div>
+    <div class="icons">
+    <a href="https://mail.google.com/mail/u/0/#inbox">Mail</a>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter</a>
+    </div>
+    <p>© 2025 sumit.ml</p>
+  </footer>
+</body>
+</html>

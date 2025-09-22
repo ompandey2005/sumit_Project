@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sumit.ml</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+  --bg: #0f0f11;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --accent: #a78bfa;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-ui: "Inter", sans-serif;
+  --container: 760px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: var(--font-ui);
+  line-height: 1.6;
+}
+
+
+body.light {
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #6d28d9;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.85);
+  border-bottom: 1px solid #2c2c2c;
+  padding: 1rem 2rem;
+  z-index: 100;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.nav a:hover {
+  color: var(--accent);
+}
+#themeToggle {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.title {
+  font-family: var(--font-mono);
+  font-size: 2.5rem;
+  margin: 0.5rem 0;
+}
+.lead {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  margin: 0.25rem 0 1rem;
+}
+.mono {
+  font-family: var(--font-mono);
+  color: var(--muted);
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.avatar {
+  width: 64px;
+  border-radius: 8px;
+}
+
+.reads ul {
+  padding-left: 1.2rem;
+}
+
+.photo img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+.photo figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.ongoings ul {
+  list-style: none;
+  padding-left: 0;
+}
+.ongoings li {
+  margin: 0.5rem 0;
+  font-family: var(--font-mono);
+  color: var(--muted);
+}
+
+.socials {
+  margin-top: 2rem;
+}
+
+.footer {
+  border-top: 1px solid #2c2c2c;
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.footer a {
+  color: var(--accent);
+}
+.footer-icons {
+  margin: 0.5rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <nav class="nav">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="learning.html">Learning</a></li>
+        <li><a href="notes.html">Notes</a></li>
+      </ul>
+      <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+
+  <main class="container">
+    <section id="about" class="intro">
+      
+      <span class="avatar">👾</span>
+      <h1 class="title">sumit.ml</h1>
+      <p class="lead">Hi! I am Sumit.</p>
+      <p class="mono">I'm a swe based in Tokyo. I love coffee, machine learning, math, and among others. Glad to have you here! Feel free to look around :)</p>
+      <p class="mono">This is my graph of thoughts, notes, and ideas.</p>
+      <p class="mono">I ramble about things on my <a href="blog.html">blog</a>; you can check it out if you're interested.</p>
+    </section>
+
+  
+    <section class="reads">
+      <h2>Recommended Reads</h2>
+      <ul>
+        <li><a href="about.html">My novice journey, a monologue</a></li>
+        <li><a href="resolution.html">My 2025 Resolution: Beyond the Roadmaps</a></li>
+        <li><a href="#">Getting Started with Machine Learning</a></li>
+      </ul>
+    </section>
+
+    <figure class="photo">
+      <img src="ind.webp" alt="Kyoto lantern">
+      <figcaption>Gion Town, Kyoto — March 2024</figcaption>
+    </figure>
+
+   
+    <section class="ongoings">
+      <h2>Current Ongoings</h2>
+      <ul>
+        <li>⚙ Studying traditional ML</li>
+        <li>➕ Learning math for ML</li>
+        <li>&lt;/&gt; Mastering the language of Python</li>
+        <li>🔥 Learning to get comfy with PyTorch till 5D</li>
+      </ul>
+    </section>
+
+  
+    <section class="socials">
+      <h2>Socials</h2>
+      <p class="mono">
+        I’m always open to chat! Ping me at 
+        <a href="mailto:sumit@sumit.ml">sumit@sumit.ml</a> or 
+        <a href="https://x.com/">Twitter</a>.
+      </p>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <p><a href="#top">To the Top</a></p>
+    <div class="footer-icons">
+      <a href="https://mail.google.com/mail/u/0/#inbox">Mail</a>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter</a>
+    </div>
+    <p>© 2025 sumit.ml</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+    });
+  </script>
+</body>
+</html>
